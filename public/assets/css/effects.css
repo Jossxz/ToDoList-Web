@@ -1,0 +1,127 @@
+/* Camadas de efeitos: ondas de toque, fundos dos temas e neve. Nenhuma bloqueia toques. */
+
+.ripple-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.backdrop-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.front-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.backdrop.is-visible {
+  opacity: 1;
+}
+
+/* ------------------------------------------------------------- Aurora */
+.aurora-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(28px);
+  mix-blend-mode: screen;
+  opacity: 0.55;
+  transform: rotate(var(--rot));
+  animation-name: aurora-drift, aurora-breath;
+  animation-timing-function: ease-in-out, ease-in-out;
+  animation-iteration-count: infinite, infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes aurora-drift {
+  0% {
+    transform: translate(-14%, -10%) rotate(var(--rot)) scale(1);
+  }
+  50% {
+    transform: translate(10%, 8%) rotate(calc(var(--rot) + 10deg)) scale(1.12);
+  }
+  100% {
+    transform: translate(16%, -6%) rotate(calc(var(--rot) - 6deg)) scale(0.95);
+  }
+}
+
+@keyframes aurora-breath {
+  from {
+    opacity: 0.38;
+  }
+  to {
+    opacity: 0.62;
+  }
+}
+
+.aurora-particle {
+  position: absolute;
+  bottom: -10px;
+  border-radius: 50%;
+  filter: blur(0.4px);
+  animation: aurora-rise linear infinite;
+  will-change: transform;
+}
+
+@keyframes aurora-rise {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-110vh);
+  }
+}
+
+/* ------------------------------------------------------------- Vice City */
+.vice-image {
+  position: absolute;
+  inset: 0;
+  background: url("../backgrounds/vice_city.jpg") center / cover no-repeat;
+  opacity: 0.24;
+}
+
+.vice-glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(13, 10, 20, 0.2) 0%, rgba(13, 10, 20, 0.55) 60%, rgba(13, 10, 20, 0.85) 100%);
+}
+
+/* ------------------------------------------------------------- Natal */
+.snow-tree,
+.snow-front {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.snow-front {
+  opacity: 0.9;
+}
+
+/* com fundo especial, o topo e as abas ficam translúcidos para o fundo aparecer */
+:root[data-theme="Aurora"] .app-top,
+:root[data-theme="Vice City"] .app-top,
+:root[data-theme="Natal"] .app-top {
+  background: color-mix(in srgb, var(--bg) 55%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob,
+  .aurora-particle {
+    animation: none;
+  }
+}

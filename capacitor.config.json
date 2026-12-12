@@ -1,0 +1,15 @@
+{
+  "appId": "com.tasks.todo",
+  "appName": "Tasks",
+  "webDir": "public",
+  "android": {
+    "backgroundColor": "#0F1115"
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false,
+      "backgroundColor": "#0F1115",
+      "style": "DARK"
+    }
+  }
+}

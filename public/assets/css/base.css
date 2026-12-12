@@ -1,0 +1,147 @@
+/* Base: variáveis do tema (o App troca os valores), reset e layout geral. */
+:root {
+  --bg: #0F1115;
+  --surface: #171A21;
+  --surface2: #1F232C;
+  --text: #E8EAF0;
+  --muted: #7C8392;
+  --border: #232833;
+  --accent: #6C8CFF;
+  --accent-hover: #869FFF;
+  --accent-fg: #0B0D12;
+  --danger: #E5484D;
+
+  --radius: 12px;
+  --gutter: 16px;
+  --tabbar-h: 62px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  color-scheme: dark;
+}
+
+:root.theme-light {
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  transition: background-color 0.3s ease;
+}
+
+body {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  padding: 0;
+  touch-action: manipulation;
+}
+
+input {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.icon {
+  display: block;
+  flex: none;
+}
+
+#app {
+  height: 100%;
+}
+
+/* ------------------------------------------------------------------ layout */
+.app-shell {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: opacity 0.34s ease;
+}
+
+.app-shell.is-hidden {
+  opacity: 0;
+}
+
+.app-top {
+  flex: none;
+  padding: calc(var(--safe-top) + 8px) var(--gutter) 0;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.app-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px var(--gutter) 24px;
+  scrollbar-width: none;
+}
+
+.app-content::-webkit-scrollbar {
+  display: none;
+}
+
+.view {
+  display: none;
+}
+
+.view.is-active {
+  display: block;
+  animation: view-in 0.22s ease;
+}
+
+@keyframes view-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* telas largas (tablet/desktop): conteúdo centralizado */
+@media (min-width: 720px) {
+  .app-top,
+  .app-content {
+    padding-left: max(var(--gutter), calc((100% - 680px) / 2));
+    padding-right: max(var(--gutter), calc((100% - 680px) / 2));
+  }
+}

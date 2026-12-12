@@ -17,6 +17,7 @@ const BURST_COLORS = {
   "Equipe MIS": ["#2D9CFF", "#55B0FF", "#EAF2FC"],
   "Aurora": ["#5EEAD4", "#8B5CF6", "#3B82F6", "#EC4899"],
   "Plantação": ["#7cc96c", "#ffe27a", "#e8578a", "#f5f3ea"],
+  "Cidade Pixel": ["#FFC94A", "#9EE7FF", "#E5484D", "#22C55E", "#3B82F6"],
 };
 
 function greeting(pending) {

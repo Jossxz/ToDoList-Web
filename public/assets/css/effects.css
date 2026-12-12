@@ -112,10 +112,60 @@
   opacity: 0.9;
 }
 
+/* ------------------------------------------------------------- Cidade Pixel */
+.pixel-city {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* visual de 8 bits: cantos retos e sombras "duras" deslocadas */
+:root[data-theme="Cidade Pixel"] {
+  --radius: 0px;
+}
+
+:root[data-theme="Cidade Pixel"] .app-shell *:not(.card-check):not(.theme-swatch):not(.tag-dot),
+:root[data-theme="Cidade Pixel"] .sheet,
+:root[data-theme="Cidade Pixel"] .sheet *,
+:root[data-theme="Cidade Pixel"] .dropdown-menu,
+:root[data-theme="Cidade Pixel"] .dropdown-menu * {
+  border-radius: 0 !important;
+}
+
+:root[data-theme="Cidade Pixel"] .card,
+:root[data-theme="Cidade Pixel"] .panel-card {
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  border: 2px solid var(--border);
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="Cidade Pixel"] .btn-accent,
+:root[data-theme="Cidade Pixel"] .btn-add {
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="Cidade Pixel"] .btn-accent:active,
+:root[data-theme="Cidade Pixel"] .btn-add:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="Cidade Pixel"] .header-title,
+:root[data-theme="Cidade Pixel"] .panel-title,
+:root[data-theme="Cidade Pixel"] .sheet-title {
+  font-family: ui-monospace, "Cascadia Mono", "Roboto Mono", "Courier New", monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 /* com fundo especial, o topo e as abas ficam translúcidos para o fundo aparecer */
 :root[data-theme="Aurora"] .app-top,
 :root[data-theme="Vice City"] .app-top,
-:root[data-theme="Natal"] .app-top {
+:root[data-theme="Natal"] .app-top,
+:root[data-theme="Cidade Pixel"] .app-top {
   background: color-mix(in srgb, var(--bg) 55%, transparent);
 }
 

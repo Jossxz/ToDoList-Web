@@ -1,12 +1,14 @@
-// Liga e desliga o fundo especial de cada tema (Aurora, Vice City, Natal).
+// Liga e desliga o fundo especial de cada tema (Aurora, Vice City, Natal, Cidade Pixel).
 import { AuroraBackdrop } from "./backdrops/AuroraBackdrop.js";
 import { ViceCityBackdrop } from "./backdrops/ViceCityBackdrop.js";
 import { Snowfall } from "./backdrops/Snowfall.js";
+import { PixelCity } from "./backdrops/PixelCity.js";
 
 const FACTORIES = {
   "Aurora": () => new AuroraBackdrop(),
   "Vice City": () => new ViceCityBackdrop(),
   "Natal": () => new Snowfall(),
+  "Cidade Pixel": () => new PixelCity(),
 };
 
 export class BackdropManager {

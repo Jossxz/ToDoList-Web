@@ -45,6 +45,12 @@ export const THEMES = {
     accent: "#5EEAD4", accent_hover: "#8CF2E2", accent_fg: "#062421",
     danger: "#FF6B81",
   },
+  "Cidade Pixel": {
+    bg: "#11132A", surface: "#1A1D38", surface2: "#242849",
+    text: "#EEF1FF", muted: "#8A90B8", border: "#2E3358",
+    accent: "#FFC94A", accent_hover: "#FFD978", accent_fg: "#1A1405",
+    danger: "#FF5A5F",
+  },
   [GARDEN_THEME]: {
     bg: "#121c16", surface: "#1b2a21", surface2: "#24372b",
     text: "#e6f0df", muted: "#8ea594", border: "#31493a",

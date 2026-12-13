@@ -18,6 +18,7 @@ const BURST_COLORS = {
   "Aurora": ["#5EEAD4", "#8B5CF6", "#3B82F6", "#EC4899"],
   "Plantação": ["#7cc96c", "#ffe27a", "#e8578a", "#f5f3ea"],
   "Cidade Pixel": ["#FFC94A", "#9EE7FF", "#E5484D", "#22C55E", "#3B82F6"],
+  "Estacionamento": ["#7CFF6B", "#F7D038", "#F2F0E2", "#D8403A", "#3A6FD8"],
 };
 
 function greeting(pending) {

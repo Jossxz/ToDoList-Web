@@ -51,6 +51,12 @@ export const THEMES = {
     accent: "#FFC94A", accent_hover: "#FFD978", accent_fg: "#1A1405",
     danger: "#FF5A5F",
   },
+  "Estacionamento": {
+    bg: "#1B2B4A", surface: "#22375E", surface2: "#2B4473",
+    text: "#F3F6FF", muted: "#A7B6D9", border: "#3C5A92",
+    accent: "#7CFF6B", accent_hover: "#A2FF95", accent_fg: "#0E2A12",
+    danger: "#FF6A5A",
+  },
   [GARDEN_THEME]: {
     bg: "#121c16", surface: "#1b2a21", surface2: "#24372b",
     text: "#e6f0df", muted: "#8ea594", border: "#31493a",

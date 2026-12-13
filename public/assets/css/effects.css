@@ -122,40 +122,74 @@
   image-rendering: crisp-edges;
 }
 
-/* visual de 8 bits: cantos retos e sombras "duras" deslocadas */
-:root[data-theme="Cidade Pixel"] {
+/* o estacionamento é bem colorido: um pouco mais apagado para o texto ler bem */
+.backdrop-parking.is-visible {
+  opacity: 0.72;
+}
+
+/* Estacionamento: painéis e botões em relevo, como as interfaces de jogos dos anos 90 */
+:root[data-theme="Estacionamento"] .card,
+:root[data-theme="Estacionamento"] .panel-card,
+:root[data-theme="Estacionamento"] .field,
+:root[data-theme="Estacionamento"] .dropdown-btn,
+:root[data-theme="Estacionamento"] .btn,
+:root[data-theme="Estacionamento"] .tabbar {
+  border: none !important;
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.22),
+    inset -2px -2px 0 rgba(0, 0, 0, 0.5),
+    3px 3px 0 rgba(0, 0, 0, 0.35) !important;
+}
+
+:root[data-theme="Estacionamento"] .field {
+  /* campos de texto ficam "afundados" */
+  box-shadow:
+    inset 2px 2px 0 rgba(0, 0, 0, 0.5),
+    inset -2px -2px 0 rgba(255, 255, 255, 0.15) !important;
+}
+
+:root[data-theme="Estacionamento"] .btn:active,
+:root[data-theme="Estacionamento"] .btn-add:active {
+  transform: translate(1px, 1px);
+  box-shadow:
+    inset 2px 2px 0 rgba(0, 0, 0, 0.5),
+    inset -2px -2px 0 rgba(255, 255, 255, 0.15) !important;
+}
+
+/* visual de 8 bits (Cidade Pixel e Estacionamento): cantos retos e sombras "duras" deslocadas */
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) {
   --radius: 0px;
 }
 
-:root[data-theme="Cidade Pixel"] .app-shell *:not(.card-check):not(.theme-swatch):not(.tag-dot),
-:root[data-theme="Cidade Pixel"] .sheet,
-:root[data-theme="Cidade Pixel"] .sheet *,
-:root[data-theme="Cidade Pixel"] .dropdown-menu,
-:root[data-theme="Cidade Pixel"] .dropdown-menu * {
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .app-shell *:not(.card-check):not(.theme-swatch):not(.tag-dot),
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .sheet,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .sheet *,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .dropdown-menu,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .dropdown-menu * {
   border-radius: 0 !important;
 }
 
-:root[data-theme="Cidade Pixel"] .card,
-:root[data-theme="Cidade Pixel"] .panel-card {
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .card,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .panel-card {
   background: color-mix(in srgb, var(--surface) 90%, transparent);
   border: 2px solid var(--border);
   box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
 }
 
-:root[data-theme="Cidade Pixel"] .btn-accent,
-:root[data-theme="Cidade Pixel"] .btn-add {
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-accent,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-add {
   box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
 }
 
-:root[data-theme="Cidade Pixel"] .btn-accent:active,
-:root[data-theme="Cidade Pixel"] .btn-add:active {
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-accent:active,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-add:active {
   transform: translate(2px, 2px);
   box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
 }
 
-:root[data-theme="Cidade Pixel"] .header-title,
-:root[data-theme="Cidade Pixel"] .panel-title,
-:root[data-theme="Cidade Pixel"] .sheet-title {
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .header-title,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .panel-title,
+:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .sheet-title {
   font-family: ui-monospace, "Cascadia Mono", "Roboto Mono", "Courier New", monospace;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -165,7 +199,8 @@
 :root[data-theme="Aurora"] .app-top,
 :root[data-theme="Vice City"] .app-top,
 :root[data-theme="Natal"] .app-top,
-:root[data-theme="Cidade Pixel"] .app-top {
+:root[data-theme="Cidade Pixel"] .app-top,
+:root[data-theme="Estacionamento"] .app-top {
   background: color-mix(in srgb, var(--bg) 55%, transparent);
 }
 

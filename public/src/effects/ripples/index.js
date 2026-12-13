@@ -9,6 +9,7 @@ import claro from "./claro.js";
 import aurora from "./aurora.js";
 import plantacao from "./plantacao.js";
 import cidadePixel from "./cidadePixel.js";
+import estacionamento from "./estacionamento.js";
 
 export const RIPPLES = {
   "Grafite": grafite,
@@ -20,6 +21,7 @@ export const RIPPLES = {
   "Aurora": aurora,
   "Plantação": plantacao,
   "Cidade Pixel": cidadePixel,
+  "Estacionamento": estacionamento,
 };
 
 export const DEFAULT_RIPPLE = grafite;

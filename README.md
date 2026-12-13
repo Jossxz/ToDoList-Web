@@ -1,7 +1,7 @@
 # Tasks — Android
 
 Versão Android do Tasks (To-Do List). É a mesma lógica do app desktop (tasks, tags, diário,
-histórico, tarefas diárias, Plantação, intro e os 8 temas), refeita como web app mobile e
+histórico, tarefas diárias, Plantação, intro e os 9 temas), refeita como web app mobile e
 empacotada como APK com o [Capacitor](https://capacitorjs.com).
 
 **O que mudou nos temas:** o cursor animado do desktop virou **ondas do tema em volta do toque**.
@@ -17,8 +17,12 @@ Cada toque na tela solta o efeito do tema ativo no ponto tocado:
 | Claro | duas ondas finas, como gota na água |
 | Aurora | anéis com as cores da aurora + esfera que achata e volta |
 | Plantação | onda verde + folhas e pétalas voando |
+| Cidade Pixel | anel de blocos em degraus + pixels saltando + "+1" subindo |
 
 Os fundos especiais continuam (Aurora animada, imagem do Vice City, neve e árvore do Natal, cenário da Plantação).
+O tema **Cidade Pixel** tem uma cidade em pixel art à noite: prédios com janelas acendendo e apagando,
+cidadãos andando na calçada (alguns param para olhar o celular), carros nas duas pistas e um
+estacionamento onde os carros entram e saem das vagas.
 
 ## Estrutura
 
@@ -45,7 +49,7 @@ TASKSAndroid/
          ├─ TouchRipples.js        motor das ondas de toque
          ├─ ripples/               uma onda por tema (grafite.js, viceCity.js, …) + index.js
          ├─ BackdropManager.js
-         └─ backdrops/             AuroraBackdrop, ViceCityBackdrop, Snowfall
+         └─ backdrops/             AuroraBackdrop, ViceCityBackdrop, Snowfall, PixelCity
 ```
 
 Para criar a onda de um tema novo: crie `public/src/effects/ripples/meuTema.js` exportando

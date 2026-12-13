@@ -8,6 +8,7 @@ import natal from "./natal.js";
 import claro from "./claro.js";
 import aurora from "./aurora.js";
 import plantacao from "./plantacao.js";
+import cidadePixel from "./cidadePixel.js";
 
 export const RIPPLES = {
   "Grafite": grafite,
@@ -18,6 +19,7 @@ export const RIPPLES = {
   "Claro": claro,
   "Aurora": aurora,
   "Plantação": plantacao,
+  "Cidade Pixel": cidadePixel,
 };
 
 export const DEFAULT_RIPPLE = grafite;

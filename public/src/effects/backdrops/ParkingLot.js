@@ -27,7 +27,7 @@ const CAR_COLORS = ["#D8403A", "#3A6FD8", "#2FA34B", "#E89A2B", "#D64C9A", "#ECE
 
 export class ParkingLot {
   constructor() {
-    this.canvas = h("canvas", { class: "pixel-city" });
+    this.canvas = h("canvas", { class: "pixel-canvas" });
     this.el = h("div", { class: "backdrop backdrop-parking" }, this.canvas);
     this.running = false;
     this._onResize = () => this._resize();

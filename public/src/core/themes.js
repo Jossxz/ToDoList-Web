@@ -45,12 +45,6 @@ export const THEMES = {
     accent: "#5EEAD4", accent_hover: "#8CF2E2", accent_fg: "#062421",
     danger: "#FF6B81",
   },
-  "Cidade Pixel": {
-    bg: "#11132A", surface: "#1A1D38", surface2: "#242849",
-    text: "#EEF1FF", muted: "#8A90B8", border: "#2E3358",
-    accent: "#FFC94A", accent_hover: "#FFD978", accent_fg: "#1A1405",
-    danger: "#FF5A5F",
-  },
   "Estacionamento": {
     bg: "#1B2B4A", surface: "#22375E", surface2: "#2B4473",
     text: "#F3F6FF", muted: "#A7B6D9", border: "#3C5A92",
@@ -75,6 +69,7 @@ export const THEME_ALIASES = {
   "Equipe Analistas MIS": "Equipe MIS",
   "Noite de Natal": "Natal",
   "Windows 98 Pixel": "Grafite",
+  "Cidade Pixel": "Estacionamento",
 };
 
 export const CATEGORY_PALETTE = [

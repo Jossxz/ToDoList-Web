@@ -112,8 +112,8 @@
   opacity: 0.9;
 }
 
-/* ------------------------------------------------------------- Cidade Pixel */
-.pixel-city {
+/* ------------------------------------------------------------- Estacionamento */
+.pixel-canvas {
   position: absolute;
   left: 0;
   top: 0;
@@ -156,40 +156,40 @@
     inset -2px -2px 0 rgba(255, 255, 255, 0.15) !important;
 }
 
-/* visual de 8 bits (Cidade Pixel e Estacionamento): cantos retos e sombras "duras" deslocadas */
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) {
+/* visual de 8 bits: cantos retos e sombras "duras" deslocadas */
+:root[data-theme="Estacionamento"] {
   --radius: 0px;
 }
 
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .app-shell *:not(.card-check):not(.theme-swatch):not(.tag-dot),
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .sheet,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .sheet *,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .dropdown-menu,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .dropdown-menu * {
+:root[data-theme="Estacionamento"] .app-shell *:not(.card-check):not(.theme-swatch):not(.tag-dot),
+:root[data-theme="Estacionamento"] .sheet,
+:root[data-theme="Estacionamento"] .sheet *,
+:root[data-theme="Estacionamento"] .dropdown-menu,
+:root[data-theme="Estacionamento"] .dropdown-menu * {
   border-radius: 0 !important;
 }
 
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .card,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .panel-card {
+:root[data-theme="Estacionamento"] .card,
+:root[data-theme="Estacionamento"] .panel-card {
   background: color-mix(in srgb, var(--surface) 90%, transparent);
   border: 2px solid var(--border);
   box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
 }
 
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-accent,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-add {
+:root[data-theme="Estacionamento"] .btn-accent,
+:root[data-theme="Estacionamento"] .btn-add {
   box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
 }
 
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-accent:active,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .btn-add:active {
+:root[data-theme="Estacionamento"] .btn-accent:active,
+:root[data-theme="Estacionamento"] .btn-add:active {
   transform: translate(2px, 2px);
   box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
 }
 
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .header-title,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .panel-title,
-:root:is([data-theme="Cidade Pixel"], [data-theme="Estacionamento"]) .sheet-title {
+:root[data-theme="Estacionamento"] .header-title,
+:root[data-theme="Estacionamento"] .panel-title,
+:root[data-theme="Estacionamento"] .sheet-title {
   font-family: ui-monospace, "Cascadia Mono", "Roboto Mono", "Courier New", monospace;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -199,7 +199,6 @@
 :root[data-theme="Aurora"] .app-top,
 :root[data-theme="Vice City"] .app-top,
 :root[data-theme="Natal"] .app-top,
-:root[data-theme="Cidade Pixel"] .app-top,
 :root[data-theme="Estacionamento"] .app-top {
   background: color-mix(in srgb, var(--bg) 55%, transparent);
 }
